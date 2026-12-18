@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1184" height="286" viewBox="0 0 1184 286" role="img" aria-labelledby="name">
+  <title id="name">OopsItsLucy • VRChat, Unity and PICO 4 Pro</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".38">
+      <stop stop-color="#240f25"/><stop offset=".5" stop-color="#16152b"/><stop offset="1" stop-color="#0d1730"/>
+    </linearGradient>
+    <linearGradient id="beam" x2="1" y2=".45">
+      <stop stop-color="#ff85b4"/><stop offset=".47" stop-color="#e6b5ff"/><stop offset="1" stop-color="#78cdfc"/>
+    </linearGradient>
+    <radialGradient id="bloom">
+      <stop stop-color="#8160ba" stop-opacity=".44"/><stop offset="1" stop-color="#1b1635" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#e1dcff" fill-opacity=".12"/>
+    </pattern>
+    <path id="star" d="M0 -15 Q2.5 -2.5 13 0 Q2.5 2.5 0 15 Q-2.5 2.5 -13 0 Q-2.5 -2.5 0 -15Z"/>
+    <clipPath id="frame"><rect width="1184" height="286" rx="26"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1184" height="286" fill="url(#sky)"/>
+    <rect width="1184" height="286" fill="url(#grid)"/>
+    <ellipse cx="898" cy="145" rx="333" ry="252" fill="url(#bloom)"/>
+    <g fill="none" stroke="url(#beam)" stroke-opacity=".27">
+      <path d="M-65 198Q280 540 745 188T1330 33" stroke-width="2"/>
+      <path d="M-90 234Q350 532 748 203T1300 38"/>
+      <ellipse cx="917" cy="147" rx="153" ry="153"/>
+      <ellipse cx="917" cy="147" rx="120" ry="120" stroke-dasharray="3 9"/>
+    </g>
+    <g font-family="Inter,Helvetica Neue,Arial,sans-serif">
+      <text x="66" y="69" fill="#f3bddc" font-weight="600" font-size="17" letter-spacing="3.1">HELLO FROM VR</text>
+      <text x="60" y="165" font-size="94" fill="#fff5fe" font-weight="750" letter-spacing="-4">OopsIts<tspan fill="url(#beam)">Lucy</tspan></text>
+      <text x="67" y="222" font-size="24" fill="#d2c8e8" font-weight="500" letter-spacing=".6">VRChat avatars   ·   Unity   ·   PICO 4 Pro</text>
+    </g>
+    <g transform="translate(917 147) rotate(-8)" fill="#211e3d" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse rx="186" ry="52" transform="rotate(-13)" stroke="url(#beam)" fill="none" stroke-width="2" opacity=".8"/>
+      <path d="M-82 5 L-78 -85 Q-75 -99 -63 -91 L-22 -62 Q0 -67 22 -62 L63 -91 Q75 -99 78 -85 L82 5 Q87 78 0 83 Q-87 78 -82 5Z" stroke="url(#beam)" stroke-width="6"/>
+      <path d="M-64 -72L-45 -58L-65 -53Z" fill="#ffb5d5"/><path d="M64 -72L45 -58L65 -53Z" fill="#bbaeff"/>
+      <path d="M-62 -40H62Q95 -40 95 -9V7Q95 37 63 37H36C19 37 14 24 0 24S-19 37 -36 37H-63Q-95 37 -95 7V-9Q-95 -40 -62 -40Z" stroke="url(#beam)" stroke-width="6" fill="#13152b"/>
+      <g fill="none" stroke="#fdedff" stroke-width="7">
+        <path d="M-40 -11V8M26 4Q38 -10 52 4"/>
+        <path d="M-16 45Q-12 54 0 46Q12 54 16 45" stroke-width="4"/>
+      </g>
+      <path d="M-98 32L-121 26M-93 44L-112 52M98 32L121 26M93 44L112 52" stroke="url(#beam)" stroke-width="4"/>
+    </g>
+    <g fill="#ffc9de"><use href="#star" x="669" y="72"/><use href="#star" x="1092" y="207"/><circle cx="747" cy="222" r="5"/></g>
+    <g fill="#a8e1ff"><use href="#star" x="1090" y="51"/><use href="#star" transform="translate(617 180) scale(.5)"/><circle cx="724" cy="111" r="4"/></g>
+  </g>
+</svg>
