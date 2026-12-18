@@ -8,16 +8,16 @@ I make VRChat avatars in Unity. I love the little expressions that make an avata
 
 It started with a small challenge. Could I puff out just my left cheek in VRChat, then just my right one, with the headset doing the work?
 
-I built **LumaFace** on top of [WolalaQAQ’s PicoEnhance](https://github.com/WolalaQAQ/PicoEnhance). It keeps the mouth camera feed on the PICO and sends expression values to VRCFaceTracking. The first beta is ready for headset testing.
+I built **LumaFace** on top of [WolalaQAQ’s PicoEnhance](https://github.com/WolalaQAQ/PicoEnhance). It keeps the mouth camera feed on the PICO and sends expression values to VRCFaceTracking. I tried the Fast profile on my PICO 4 Pro in VRChat. The new Windows module keeps my tongue out when I move it sideways, and I can tune how soon it tilts up.
 
-**[Download the experimental beta](https://github.com/OopsItsLucy/LumaFace/releases/tag/v1.0.0-beta.1)** &nbsp; · &nbsp; [English guide](https://github.com/OopsItsLucy/LumaFace#install) &nbsp; · &nbsp; [Deutsch](https://github.com/OopsItsLucy/LumaFace/blob/main/README.de.md) &nbsp; · &nbsp; [简体中文](https://github.com/OopsItsLucy/LumaFace/blob/main/README.zh-CN.md)
+**[Download the PICO app and both modules](https://github.com/OopsItsLucy/LumaFace/releases/tag/v1.0.1-test.1)** &nbsp; · &nbsp; [English guide](https://github.com/OopsItsLucy/LumaFace/blob/main/README.md) &nbsp; · &nbsp; [Deutsch](https://github.com/OopsItsLucy/LumaFace/blob/main/README.de.md) &nbsp; · &nbsp; [简体中文](https://github.com/OopsItsLucy/LumaFace/blob/main/README.zh-CN.md)
 
 <details>
 <summary><strong>Deutsch</strong> · Woran ich gerade bastle</summary>
 
 Ich bin Lucy und erstelle in Unity Avatare für VRChat. Am meisten mag ich die kleinen Details der Mimik. Wenn ich die Zunge schräg rausstrecke, soll mein Avatar das auch können. 😋
 
-Mit **[LumaFace](https://github.com/OopsItsLucy/LumaFace/blob/main/README.de.md)** berechnet die PICO die zusätzlichen Mundbewegungen direkt auf der Brille. Der PC streamt das Spiel und VRCFaceTracking bekommt die fertigen Werte. Die erste Beta wartet auf ihren Praxistest.
+Mit **[LumaFace](https://github.com/OopsItsLucy/LumaFace/blob/main/README.de.md)** berechnet die PICO die zusätzlichen Mundbewegungen direkt auf der Brille. Beim ersten Spiegeltest in VRChat bewegte sich die Zunge nur im Mund. Jetzt bleibt sie auch seitlich draußen. Wenn die erste Beta bei dir läuft, reicht für die Korrektur das neue VRCFaceTracking-Modul.
 
 </details>
 
@@ -26,6 +26,6 @@ Mit **[LumaFace](https://github.com/OopsItsLucy/LumaFace/blob/main/README.de.md)
 
 你好，我是 Lucy。我喜欢用 Unity 制作 VRChat 虚拟形象，尤其喜欢琢磨那些让表情更自然的小细节，比如只鼓起一边的脸颊，或向朋友做个鬼脸。
 
-我开发的 **[LumaFace](https://github.com/OopsItsLucy/LumaFace/blob/main/README.zh-CN.md)** 在 PICO 4 Pro 上直接处理嘴部图像。电脑负责串流游戏，VRCFaceTracking 只接收追踪数据。首个测试版已经发布，实际效果还有待真机验证。
+我开发的 **[LumaFace](https://github.com/OopsItsLucy/LumaFace/blob/main/README.zh-CN.md)** 在 PICO 4 Pro 上直接处理嘴部图像。我已经在 VRChat 里试过快速配置。新版 VRCFaceTracking 模块可以让舌头在向侧面移动时保持伸出，还能调节上翘幅度。已经使用首个 Beta 的朋友只需更新电脑端模块。
 
 </details>
