@@ -4,18 +4,20 @@
 
 I make VRChat avatars in Unity. I love the little expressions that make an avatar feel like you, from a one-sided grin to the exact moment you stick your tongue out at a friend.
 
-### What I'm building
+### [LumaFace](https://github.com/OopsItsLucy/LumaFace) · PICO 4 Pro
 
-**LumaFace** started with a very specific problem. I wanted to puff out just my left cheek in VRChat, then just my right one. And I wanted my PICO 4 Pro to do the tracking while my PC streamed the game.
+It started with a small challenge. Could I puff out just my left cheek in VRChat, then just my right one, with the headset doing the work?
 
-I'm working on an on-headset approach based on [WolalaQAQ's PicoEnhance](https://github.com/WolalaQAQ/PicoEnhance). It keeps the camera feed on the headset and sends expression values to VRCFaceTracking.
+I built **LumaFace** on top of [WolalaQAQ’s PicoEnhance](https://github.com/WolalaQAQ/PicoEnhance). It keeps the mouth camera feed on the PICO and sends expression values to VRCFaceTracking. The first beta is ready for headset testing.
+
+**[Download the experimental beta](https://github.com/OopsItsLucy/LumaFace/releases/tag/v1.0.0-beta.1)** &nbsp; · &nbsp; [English guide](https://github.com/OopsItsLucy/LumaFace#install) &nbsp; · &nbsp; [Deutsch](https://github.com/OopsItsLucy/LumaFace/blob/main/README.de.md) &nbsp; · &nbsp; [简体中文](https://github.com/OopsItsLucy/LumaFace/blob/main/README.zh-CN.md)
 
 <details>
-<summary><strong>Deutsch</strong> · Was ich gerade baue</summary>
+<summary><strong>Deutsch</strong> · Woran ich gerade bastle</summary>
 
-Ich bin Lucy und bastle in Unity an VRChat-Avataren. Am meisten mag ich die kleinen Details der Mimik. Wenn ich meiner Freundin die Zunge schräg rausstrecke, soll mein Avatar das auch können. 😋
+Ich bin Lucy und erstelle in Unity Avatare für VRChat. Am meisten mag ich die kleinen Details der Mimik. Wenn ich die Zunge schräg rausstrecke, soll mein Avatar das auch können. 😋
 
-Mit **LumaFace** möchte ich die Auswertung direkt auf meiner PICO 4 Pro laufen lassen. Mein PC streamt das Spiel und VRCFaceTracking bekommt die fertigen Werte.
+Mit **[LumaFace](https://github.com/OopsItsLucy/LumaFace/blob/main/README.de.md)** berechnet die PICO die zusätzlichen Mundbewegungen direkt auf der Brille. Der PC streamt das Spiel und VRCFaceTracking bekommt die fertigen Werte. Die erste Beta wartet auf ihren Praxistest.
 
 </details>
 
@@ -24,6 +26,6 @@ Mit **LumaFace** möchte ich die Auswertung direkt auf meiner PICO 4 Pro laufen 
 
 你好，我是 Lucy。我喜欢用 Unity 制作 VRChat 虚拟形象，尤其喜欢琢磨那些让表情更自然的小细节，比如只鼓起一边的脸颊，或向朋友做个鬼脸。
 
-我正在开发 **LumaFace**，希望让 PICO 4 Pro 在头显上直接处理嘴部图像。电脑负责串流游戏，VRCFaceTracking 只接收追踪数据。
+我开发的 **[LumaFace](https://github.com/OopsItsLucy/LumaFace/blob/main/README.zh-CN.md)** 在 PICO 4 Pro 上直接处理嘴部图像。电脑负责串流游戏，VRCFaceTracking 只接收追踪数据。首个测试版已经发布，实际效果还有待真机验证。
 
 </details>
